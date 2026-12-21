@@ -101,5 +101,4 @@ workflow, termasuk preprocessing kategorikal dan standardisasi numerik.
 
 ## Visualisasi dan Sumber Eksternal
 
-Tautan dashboard tersedia di `docs/url.txt`. Pastikan izin akses Google Sheets dan
-Looker Studio sudah dipublikasikan sesuai kebutuhan repository.
+Tautan dashboard tersedia di `docs/url.txt`.
