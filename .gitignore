@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor and tool cache
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Orange temporary outputs
+*.pkl
+*.pkcls
+!model_tree.pkcls
